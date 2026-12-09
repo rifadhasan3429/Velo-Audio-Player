@@ -13,10 +13,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
+      - name: Clone SHA-256 Repository
+        run: |
+          git clone --depth=1 -b main https://github.com/${{ github.repository }}.git .
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
