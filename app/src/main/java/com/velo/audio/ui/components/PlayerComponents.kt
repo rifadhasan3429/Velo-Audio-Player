@@ -158,3 +158,15 @@ fun CircleControlBtn(
         content()
     }
 }
+@Composable
+fun ThreeDotCircleButton() {
+    Box(
+        modifier = Modifier
+            .size(40.dp)
+            .clip(CircleShape)
+            .background(Color(0xCC16181F)),
+        contentAlignment = Alignment.Center
+    ) {
+        Text("⋮", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+    }
+}
